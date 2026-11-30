@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0485-max-consecutive-ones) |
+| [0566-reshape-the-matrix](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0566-reshape-the-matrix) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0724-find-pivot-index](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0905-sort-array-by-parity) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0258-add-digits) |
+| [0566-reshape-the-matrix](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0566-reshape-the-matrix) |
 | [1929-concatenation-of-array](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/1929-concatenation-of-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2553-separate-the-digits-in-an-array](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/2553-separate-the-digits-in-an-array) |
@@ -106,4 +108,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+## Matrix
+|  |
+| ------- |
+| [0566-reshape-the-matrix](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0566-reshape-the-matrix) |
 <!---LeetCode Topics End-->
