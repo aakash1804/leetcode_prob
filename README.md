@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/aakash1804/leetcode_prob/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0485-max-consecutive-ones) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/aakash1804/leetcode_prob/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0268-missing-number) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Two Pointers
@@ -119,4 +121,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/0566-reshape-the-matrix) |
 | [1672-richest-customer-wealth](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/1672-richest-customer-wealth) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/aakash1804/leetcode_prob/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
