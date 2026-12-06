@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/1929-concatenation-of-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2553-separate-the-digits-in-an-array](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/2553-separate-the-digits-in-an-array) |
+| [2942-find-words-containing-character](https://github.com/aakash1804/leetcode_prob/tree/master/2942-find-words-containing-character) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 ## Prefix Sum
 |  |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jammulaaakash53-crypto/leetcode_prob/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2942-find-words-containing-character](https://github.com/aakash1804/leetcode_prob/tree/master/2942-find-words-containing-character) |
 ## Matrix
 |  |
 | ------- |
